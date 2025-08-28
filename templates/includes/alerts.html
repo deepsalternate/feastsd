@@ -1,0 +1,11 @@
+                                            {% if messages %}
+                                                <div class="row show-notification">
+                                                    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                                        {% for message in messages %}
+                                                            <div class="alert alert-{{messages.tag}}" role="alert">
+                                                                {{ message }}
+                                                            </div>
+                                                        {% endfor %}
+                                                    </div>
+                                                </div>
+                                            {% endif %}
